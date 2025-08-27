@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+pytube
+requests
+yt-dlp
+instaloader
