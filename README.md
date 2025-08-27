@@ -1,70 +1,128 @@
-🎬 Telegram Video & Image Downloader Bot
-¡Descarga videos de YouTube, TikTok, Instagram Reels, Facebook Reels e imágenes de Instagram directamente en Telegram!
-Interfaz 100% visual, rápida y a prueba de errores, con historial, modalidad premium y soporte para lote.
+🎬 MultiDownloader Bot (Telegram)
 
-🚀 ¿Qué hace este bot?
-Descarga y envía al instante videos de:
+Un bot de Telegram para descargar contenido de diferentes plataformas (YouTube, TikTok, Instagram Reels, Facebook Reels) y gestionarlo con historial, límites diarios y usuarios Premium.
 
-YouTube (max. 48MB, listo para compartir)
+Soporta:
+✅ Descargas de videos en MP4
+✅ Historial por usuario
+✅ Modo Premium ilimitado (con clave)
+✅ Descarga en lote (varias URLs a la vez)
+✅ Mensajes de estado en tiempo real (descargando, enviando, reintentando...)
+✅ Base de datos JSON para usuarios Premium
+✅ Límites diarios configurables
+✅ Se puede detener con CTRL + C
 
-TikTok (sin marcas de agua)
+⚡ Instalación
 
-Instagram Reels públicos
+Clona este repositorio o descarga el código:
 
-Facebook Reels públicos
+git clone [https://github.com/Alvaro-Manzo/multidownloader-bot.git](https://github.com/Alvaro-Manzo/DOWNLOADER-TG-BOT.git)
+cd multidownloader-bot
 
-Imágenes y posts públicos de Instagram
 
-Interfaz intuitiva por botones: Elige qué descargar, ¡sin comandos difíciles!
+Crea un entorno virtual (opcional, recomendado):
 
-Descargas en lote: Pega varias URLs y el bot hace la magia automáticamente.
+python -m venv venv
+source venv/bin/activate   # Linux / Mac
+venv\Scripts\activate      # Windows
 
-Historial personal: Consulta tus últimas descargas.
 
-Sistema premium: Elimina límites diarios de descargas con contraseña especial.
+Instala dependencias:
 
-A prueba de fallos: El bot nunca se apaga por errores o caídas temporales.
+pip install -r requirements.txt
 
-🏗️ Instalación & Uso
-1. Instala dependencias
-bash
-pip install pyTelegramBotAPI yt-dlp instaloader
-2. Configura tu token
-Agrega tu token en main.py:
 
-python
-BOT_TOKEN = 'TU_TOKEN_TELEGRAM_AQUI'
-3. Ejecuta el bot
-bash
-python main.py
-💻 Características técnicas
-Código compacto y robusto, ideal para producción y enseñanza.
+Crea un bot en Telegram con @BotFather, copia tu token y pégalo en el archivo:
 
-Tolerante a errores gracias a try/except y autoreconexión.
+BOT_TOKEN = "TU_TOKEN_AQUI"
 
-JSON para usuarios premium (ID, usuario y fecha).
+📂 Archivos importantes
 
-Compatible con Mac, Linux y Windows.
+bot.py → Código principal del bot.
 
-Limites diarios configurables por usuario y tipo de contenido.
+premium_users.json → Base de datos de usuarios premium.
 
-📦 Archivos importantes
-main.py: Código fuente principal del bot.
+historial.txt → Historial de descargas de todos los usuarios.
 
-premium_users.json: Base de datos para usuarios premium (se genera automática).
+requirements.txt → Dependencias necesarias.
 
-historial.txt: Historial de descargas personales.
+▶️ Uso
 
-requirements.txt: Dependencias Python (puedes generarlo así).
+Ejecuta el bot:
 
-Ejemplo de requirements.txt
-text
+python bot.py
+
+
+El bot mostrará:
+
+🤖 Bot iniciado. Presiona CTRL + C para detenerlo.
+
+
+Para detenerlo de forma segura:
+
+CTRL + C
+
+🔑 Funcionalidades
+
+/start → Muestra el menú principal.
+
+Menú principal:
+
+🎬 YouTube
+
+🎵 TikTok
+
+🎥 Instagram Reel
+
+📺 Facebook Reel
+
+📥 Lote (descarga varias URLs a la vez)
+
+🖼️ Imagen Instagram (pendiente de implementar)
+
+🕓 Historial (últimas descargas del usuario)
+
+💎 Premium (activar con clave)
+
+💲 Precios (información de planes)
+
+👨🏻‍💻 Contacto del desarrollador
+
+ℹ️ Ayuda
+
+⚡ Límite de descargas
+
+Usuarios gratuitos → 3 videos y 5 imágenes por día.
+
+Usuarios Premium → Sin límites.
+
+🛠 Premium
+
+Se activa con la contraseña configurada en el código:
+
+PREMIUM_PASSWORD = "falcon40$$"
+
+
+Los usuarios se guardan en premium_users.json con fecha de activación.
+
+📥 Descargas en lote
+
+Permite enviar varias URLs (una por línea) y el bot las procesará automáticamente.
+
+📦 Requisitos
+
+requirements.txt:
+
 pyTelegramBotAPI
 yt-dlp
-instaloader
-🛡️ Seguridad
 
 
-👤 Autor
-Bot creado por @alvarito_y
-¡Contáctame si tienes dudas o mejoras!
+Instálalos con:
+
+pip install -r requirements.txt
+
+⚖️ Licencia
+
+Uso personal y educativo.
+
+👨🏻‍💻 Desarrollado por Alvaro Manzo
